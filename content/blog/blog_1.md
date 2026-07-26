@@ -1,6 +1,6 @@
 +++
 title = 'blog post 1 title'
-date = 2025
+date = "2025-01-01"
 description = 'blog post 1 description'
 tags = ['tag-1', 'tag-2']
 categories = ['category-1', 'category-2']
